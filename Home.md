@@ -33,8 +33,15 @@ file. You can decompress it everywhere on your machine.
 ## How to compile?
 
 ### Linux
-`cd` into the `Linux` directory of this repository and type one (or more) of
-the following:
+
+You have to have Texlive installed. As of yet, I cannot exactly tell which
+packages exactly, but having all of them installed and ready seems a good
+planto me ;-) Beside this minor issue, you need to have LilyPond installed, at
+least version `v2.19`.  
+This should be it and you should be good to go.
+
+To compile the document(s) `cd` into the `Linux` directory of this repository
+and type one (or more) of the following:
 
 To compile the *Default Chordbook*:
 ```bash
