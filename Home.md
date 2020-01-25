@@ -21,7 +21,7 @@ Chordbook is obtainable in the very same way as the Chordbook.
 ### Cloning a repository
 
 Please, we're on github - you should know things like that. If not, then this
-should now be your favourite way to obtain this document.
+should not be your favourite way to obtain this document.
 
 
 ### Download a the repository as zip file
