@@ -37,7 +37,7 @@ file. You can decompress it everywhere on your machine.
 You have to have Texlive installed. As of yet, I cannot exactly tell which
 packages exactly, but having all of them installed and ready seems a good
 planto me ;-) Beside this minor issue, you need to have LilyPond installed, at
-least version `v2.19`.  
+least version `v2.24.4`.  
 This should be it and you should be good to go.
 
 To compile the document(s) `cd` into the `Linux` directory of this repository
@@ -63,23 +63,29 @@ make music
 To compile the Extended Chordbook, the LilyPond files are mandatory.
 
 
-### Windows and Mac OS
+### MacOs Sequoia and later
+
+Install `Texlive`, `lilypond` via [Homebrew](https://brew.sh/) and then do the
+same as under Linux.
+
+
+### Windows
 
 Yeah ... good luck buddy ;-)
 
-Just kidding, the thing is, this document is still in beta or at least alpha
-state. I dropped the ability to compile on Windows a while a go, because it is
-somewhat cumbersome and I did not manage to put this whole darn thing into a
-docker container, yet. If you like to try your luck on your own, be my guest,
-but I cannot and **will not** support any of your endeavours regarding this
-matter.
+Just kidding, the thing is, this document is still in beta state. I dropped the
+ability to compile on Windows a while a go, because it is somewhat cumbersome
+and I did not manage to put this whole darn thing into a docker container, yet
+and at this point I do not care anymore, because there is
+[WSL](https://learn.microsoft.com/en-gb/windows/wsl/install).
+
+
+
+## Issues
 
 There are no glossaries nor indexes or bibliography used to this point. This
 may change in the future. The songs-package by K.W. Hamlen provides the ability
 to use *special* indexes, but I cannot see any use for my current *setup* yet.
-
-
-## Issues
 
 If you find errors or encounter other problems, feel free to open an informal
 issue in the [issue tracker][issuetracker] in this repository. I'd like to
